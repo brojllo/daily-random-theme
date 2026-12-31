@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "daily-random-theme",
+  "common_name": "Daily Random Theme",
+  "description": "Automatically picks a random Millennium theme once a day or on every startup.",
+  "author": "brojllo",
+  "version": "1.0.0",
+  "useBackend": true,
+  "backendType": "lua"
+}
